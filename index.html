@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>LifeStage - IKEA concept</title>
+<link rel="icon" href="assets/ikea-logo.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>CA | English</span><span>Student concept, not affiliated with IKEA</span></div></div>
+<header class="hdr"><div class="wrap">
+ <a class="logo" href="home.html" aria-label="IKEA home"><img src="assets/ikea-logo.svg" alt="IKEA"></a>
+ <nav><a href="home.html">Products</a><a href="home.html">Rooms</a><a href="#/" class="on">LifeStage</a></nav>
+ <span class="grow"></span>
+ <div class="icons"><button id="gear" hidden onclick="AI.settings()" aria-label="Connect" title="Connect"><svg class="ico" viewBox="0 0 24 24"><path fill="none" stroke="#111" stroke-width="1.8" d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7ZM12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></button><span><svg class="ico" viewBox="0 0 24 24"><path fill="none" stroke="#111" stroke-width="1.9" d="M3 6h18l-2.2 10.5a2 2 0 0 1-2 1.5H7.200a2 2 0 0 1-2-1.500L3 6Zm5 0c0-2 1.500-3.500 4-3.500S16 4 16 6"/></svg><b id="bagCount"></b></span></div>
+</div></header>
+<main class="wrap" id="app"></main>
+<footer class="foot"><div class="wrap">Student concept for MKTG 3000, Schulich School of Business. Not made by or affiliated with IKEA. Product information is from ikea.com/ca and may be out of date. Customers are made up. Listing photos: Royal LePage Ignite Realty, Brokerage, and RE/MAX Your Community Realty. Some room photos were edited to show a plan.</div></footer>
+<button class="chatbtn" id="chatBtn" hidden onclick="chatOpen(!$('#chat').classList.contains('on'))">Ask LifeStage</button>
+<div class="chat" id="chat" role="dialog" aria-label="Ask LifeStage"><div class="hd"><b>Ask LifeStage</b><button onclick="chatOpen(false)" aria-label="Close">×</button></div><div class="msgs" id="msgs" aria-live="polite"></div><div class="qk" id="quick"></div><form onsubmit="event.preventDefault();chatSend()"><input id="chatIn" aria-label="Message" placeholder="What should change?" autocomplete="off"><button class="btn sm blue">Send</button></form></div>
+<div class="modal" id="modal" onclick="if(event.target===this)modal()"><div class="in"><button class="x" onclick="modal()" aria-label="Close">×</button><div id="modalIn"></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/catalog.js"></script><script src="assets/looks.js"></script><script src="assets/demo.js"></script><script src="assets/demo2.js"></script><script src="assets/three.bundle.js"></script>
+<script src="js/core.js"></script><script src="js/engine.js"></script><script src="js/evolve.js"></script><script src="js/michelle.js"></script><script src="js/plan2d.js"></script><script src="js/view3d.js"></script><script src="js/edit3d.js"></script><script src="js/ai.js"></script><script src="js/journey.js"></script><script src="js/app.js"></script><script src="js/tour.js"></script>
+</body>
+</html>

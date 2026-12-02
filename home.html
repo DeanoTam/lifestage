@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Shop Furniture &amp; Home Décor - Bring Home To Life - IKEA CA</title>
+<link rel="stylesheet" href="app.css">
+<style>
+.hp h1{font-size:40px;margin:26px 0 6px}
+.hp .sub{color:var(--g7);margin:0 0 26px;font-size:14px}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.ls-tile .btn{margin-top:18px}.tile{position:relative;background-size:cover;background-position:center;min-height:300px;display:block;text-decoration:none;color:#fff;overflow:hidden}
+.tile.big{min-height:616px}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 45%)}
+.tile .t{position:absolute;left:24px;right:70px;bottom:22px;z-index:2}
+.tile .t b{display:block;font-size:24px;line-height:1.25}
+.tile .t span{font-size:14px;opacity:.95}
+.tile .arr{position:absolute;right:22px;bottom:24px;z-index:2;font-size:22px}
+.tile .badge{position:absolute;left:16px;top:16px;z-index:2}
+.col{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.ls-tile{background:#0058A3;color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;text-decoration:none}
+.ls-tile h2{font-size:30px;margin:10px 0 8px;color:#fff}
+.ls-tile p{margin:0;opacity:.92;font-size:15px;max-width:420px}
+.ls-tile .btn{background:#FFDB00;color:#111;align-self:flex-start}
+.row3{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.prodc{display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.prodc img{aspect-ratio:1;object-fit:contain;background:#fff;width:100%}
+.prodc b{font-size:13px;letter-spacing:.02em}.prodc span{font-size:13px;color:var(--g7)}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>CA | English</span><span>Student concept, not affiliated with IKEA</span></div></div>
+<header class="hdr"><div class="wrap">
+ <a class="logo" href="home.html" aria-label="IKEA home"><img src="assets/ikea-logo.svg" alt="IKEA"></a>
+ <nav><a href="home.html" class="on">Products</a><a href="home.html">Rooms</a><a href="index.html">LifeStage</a></nav>
+ <span class="grow"></span>
+ <div class="icons"><span><svg class="ico" viewBox="0 0 24 24"><path fill="none" stroke="#111" stroke-width="1.9" d="M3 6h18l-2.2 10.5a2 2 0 0 1-2 1.5H7.200a2 2 0 0 1-2-1.500L3 6Zm5 0c0-2 1.500-3.500 4-3.500S16 4 16 6"/></svg><b ></b></span></div>
+</div></header>
+<main class="wrap hp">
+ <h1>Hej! Welcome to IKEA Canada</h1>
+ <p class="sub">"Hej" is how we say hello in Swedish</p>
+ <div class="grid">
+  <a class="tile big" href="index.html" style="background-image:url('assets/renders/apt-liv-2030-natural.jpg')">
+   
+   <div class="t"><b>Your life changes. Your home should change with you.</b><span>Plan the next few years with IKEA LifeStage.</span></div><span class="arr">→</span>
+  </a>
+  <div class="col">
+   <a class="ls-tile" href="index.html"><div><h2>One apartment, three possible futures</h2><p>See what to keep, adapt, add and resell as life changes.</p></div><span class="btn">Start planning</span></a>
+   <a class="tile" href="#" style="background-image:url('assets/renders/din-host-natural.jpg')"><div class="t"><b>Dining tables that grow for the holidays</b><span>Extendable tables from $100</span></div><span class="arr">→</span></a>
+  </div>
+ </div>
+ <h2 style="margin-top:44px">Make room for the holidays</h2>
+ <div class="row3" id="prods"></div>
+</main>
+<footer class="foot"><div class="wrap">Student concept for MKTG 3000. Not made by or affiliated with IKEA.</div></footer>
+<script src="assets/catalog.js"></script>
+<script>
+const pick=["STRANDTORP","HEMNES","IVAR","SAMLA"];
+const items=pick.map(n=>CATALOG.items.find(p=>p.n.startsWith(n)&&p.loc)).filter(Boolean);
+document.getElementById('prods').innerHTML=items.map(p=>`<a class="prodc" href="index.html"><img src="assets/products/${p.id}.jpg" alt=""><b>${p.n}</b><span>${p.t}</span><span class="price"><sup>$</sup>${Math.round(p.p)}</span></a>`).join('');
+</script>
+</body>
+</html>
