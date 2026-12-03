@@ -109,6 +109,7 @@ function pFuturesM() {
   <div class="tl">${S.stages.map(col).join('')}</div>
   <h2 style="margin-top:38px">Style</h2><div class="grid3">${MST.map(k => `<button class="${k === st ? 'on' : ''}" aria-pressed="${k === st}" onclick="S.answers.style='${k}';S.plans=[];keepY(pFutures)">${look2('liv', 2030, k) ? `<img src="${look2('liv', 2030, k)}" alt="">` : ''}<span>${STYLES[k].label}</span></button>`).join('')}</div>
   ${nextBar('futures')}</section>`;
+  if (window.tourHL) tourHL();
 }
 /* Back and Next on every step once a plan exists */
 function nextBar(cur) {

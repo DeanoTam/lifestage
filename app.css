@@ -182,4 +182,5 @@ h1{font-size:34px;line-height:1.2;margin:0 0 10px;letter-spacing:-.3px}h2{font-s
 .tourhl{outline:4px solid #FFDB00!important;outline-offset:4px;border-radius:10px;animation:tourp 1.6s ease-in-out infinite}
 @keyframes tourp{50%{outline-color:#0058A3}}
 @media print{#tourc{display:none}}
+@media(min-width:641px){#tourc.l{right:auto;left:24px}}
 @media(max-width:640px){#tourc{left:8px;right:8px;bottom:8px;width:auto;padding:12px 14px 14px;border-radius:12px}#tourc p{font-size:14px;margin:6px 0 10px;line-height:1.45}#tourc .btn.sm{height:36px;padding:0 16px}.tourhl{scroll-margin-top:64px}}
